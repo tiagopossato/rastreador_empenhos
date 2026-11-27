@@ -2,7 +2,7 @@
   "schema_version": 1,
   "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2026/000140",
   "criado_em": "2026-11-12T07:15:28-03:00",
-  "atualizado_em": "2026-11-20T15:27:25-03:00",
+  "atualizado_em": "2026-11-27T09:19:26-03:00",
   "chaves_integracao": {
     "cnpj_orgao": "10635424000186",
     "uasg_codigo": "158125",
@@ -77,6 +77,6 @@
       "descricao": "17 de 17 registros com detalhamento"
     }
   ],
-  "ultima_duracao_segundos": 24.8,
+  "ultima_duracao_segundos": 28.0,
   "buscar_empenhos_portal": false
 }

@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "quantidade_relatorios": 15,
+  "quantidade_relatorios": 16,
   "relatorios": [
     {
       "pasta": "relatorio_compra_90027_2025",
       "arquivo_html": "relatorio_compra_90027_2025.html",
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2025/000272",
-      "atualizado_em": "2026-11-20T15:24:01-03:00",
+      "atualizado_em": "2026-11-27T09:15:54-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -90,7 +90,7 @@
       "pasta": "relatorio_compra_90059_2025",
       "arquivo_html": "relatorio_compra_90059_2025.html",
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2025/000282",
-      "atualizado_em": "2026-11-20T15:25:10-03:00",
+      "atualizado_em": "2026-11-27T09:38:22-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -168,14 +168,15 @@
       "id": "10635424000186-2025-282",
       "status": "atualizado",
       "erro": null,
-      "buscar_empenhos_portal": false
+      "buscar_empenhos_portal": false,
+      "ultima_tentativa_em": "2026-11-27T09:16:26-03:00"
     },
     {
       "id": "10635424000186-2024-343",
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2024/000343",
       "pasta": "processo_10635424000186-2024-343",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:26:26-03:00",
+      "atualizado_em": "2026-11-27T09:18:07-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -259,7 +260,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2025/000187",
       "pasta": "processo_10635424000186-2025-187",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:26:58-03:00",
+      "atualizado_em": "2026-11-27T09:18:56-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -343,7 +344,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2026/000140",
       "pasta": "processo_10635424000186-2026-140",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:27:25-03:00",
+      "atualizado_em": "2026-11-27T09:19:26-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -427,7 +428,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2026/000115",
       "pasta": "processo_10635424000186-2026-115",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:27:45-03:00",
+      "atualizado_em": "2026-11-27T09:20:01-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -511,7 +512,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2026/187",
       "pasta": "processo_10635424000186-2026-187",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:27:48-03:00",
+      "atualizado_em": "2026-11-27T09:20:31-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -595,7 +596,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2026/197",
       "pasta": "processo_10635424000186-2026-197",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:27:57-03:00",
+      "atualizado_em": "2026-11-27T09:20:50-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -679,7 +680,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2025/000102",
       "pasta": "processo_10635424000186-2025-102",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:29:09-03:00",
+      "atualizado_em": "2026-11-27T09:22:26-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -763,7 +764,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2025/000168",
       "pasta": "processo_10635424000186-2025-168",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:29:37-03:00",
+      "atualizado_em": "2026-11-27T09:23:15-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -847,7 +848,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2026/100",
       "pasta": "processo_10635424000186-2026-100",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:29:45-03:00",
+      "atualizado_em": "2026-11-27T09:23:45-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -932,7 +933,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/42414284000102/2026/000161",
       "pasta": "processo_42414284000102-2026-161",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:29:48-03:00",
+      "atualizado_em": "2026-11-27T09:24:07-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "42414284000102",
         "uasg_codigo": "153167",
@@ -1016,7 +1017,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2025/216",
       "pasta": "processo_10635424000186-2025-216",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:30:16-03:00",
+      "atualizado_em": "2026-11-27T09:24:59-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -1100,7 +1101,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2026/89",
       "pasta": "processo_10635424000186-2026-89",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:30:23-03:00",
+      "atualizado_em": "2026-11-27T09:25:20-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -1184,7 +1185,7 @@
       "url_pncp": "https://pncp.gov.br/app/editais/10635424000186/2026/235",
       "pasta": "processo_10635424000186-2026-235",
       "status": "atualizado",
-      "atualizado_em": "2026-11-20T15:30:28-03:00",
+      "atualizado_em": "2026-11-27T09:25:42-03:00",
       "chaves_integracao": {
         "cnpj_orgao": "10635424000186",
         "uasg_codigo": "158125",
@@ -1262,6 +1263,90 @@
       "buscar_empenhos_portal": false,
       "erro": null,
       "arquivo_html": "relatorio_compra_219_2026.html"
+    },
+    {
+      "id": "15180714000104-2025-353",
+      "url_pncp": "https://pncp.gov.br/app/editais/15180714000104/2025/000353",
+      "pasta": "processo_15180714000104-2025-353",
+      "status": "atualizado",
+      "atualizado_em": "2026-11-27T09:26:04-03:00",
+      "chaves_integracao": {
+        "cnpj_orgao": "15180714000104",
+        "uasg_codigo": "153038",
+        "uasg_nome": "UNIVERSIDADE FEDERAL DA BAHIA-UF/BA",
+        "numero_compra": "90042",
+        "ano_compra": 2025,
+        "numero_controle_pncp": "15180714000104-1-000353/2025"
+      },
+      "objeto": "PREGÃO Nº.: 90042/2025 - Registro de preços para eventual contratação de empresa especializada na prestação de serviços de manutenção de móveis, para atender às necessidades das unidades/órgãos da Universidade Federal da Bahia - UFBA",
+      "resumo_cards": [
+        {
+          "chave": "itens",
+          "rotulo": "Itens",
+          "valor": 18,
+          "exibicao": "18",
+          "descricao": "Itens publicados no edital"
+        },
+        {
+          "chave": "itens_homologados",
+          "rotulo": "Itens homologados",
+          "valor": 18,
+          "exibicao": "18",
+          "descricao": "Itens empenhados + não empenhados"
+        },
+        {
+          "chave": "itens_empenhados",
+          "rotulo": "Itens empenhados",
+          "valor": 1,
+          "exibicao": "1",
+          "descricao": "Execução acima de 0%"
+        },
+        {
+          "chave": "itens_nao_empenhados",
+          "rotulo": "Itens não empenhados",
+          "valor": 17,
+          "exibicao": "17",
+          "descricao": "Execução igual a 0%, excluídos desertos"
+        },
+        {
+          "chave": "itens_desertos",
+          "rotulo": "Itens desertos",
+          "valor": 0,
+          "exibicao": "0",
+          "descricao": "Valor homologado igual a R$ 0,00"
+        },
+        {
+          "chave": "itens_resultados_pendentes",
+          "rotulo": "Resultados pendentes",
+          "valor": 0,
+          "exibicao": "0",
+          "descricao": "Falha ao consultar resultados no PNCP"
+        },
+        {
+          "chave": "valor_estimado",
+          "rotulo": "Valor estimado",
+          "valor": 594422.1,
+          "exibicao": "R$ 594.422,10",
+          "descricao": "Soma dos valores estimados por item"
+        },
+        {
+          "chave": "valor_homologado",
+          "rotulo": "Valor homologado",
+          "valor": 925847.4,
+          "exibicao": "R$ 925.847,40",
+          "descricao": "Soma dos resultados homologados"
+        },
+        {
+          "chave": "empenhado_mapeado",
+          "rotulo": "Empenhado mapeado",
+          "valor": 19200.0,
+          "exibicao": "R$ 19.200,00",
+          "descricao": "1 de 1 registros com detalhamento"
+        }
+      ],
+      "buscar_empenhos_portal": false,
+      "erro": null,
+      "arquivo_html": "relatorio_compra_90042_2025.html"
     }
   ]
 }

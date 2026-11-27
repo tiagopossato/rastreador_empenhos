@@ -25116,52 +25116,6 @@
   "cache_reutilizado": true,
   "empenhos": [
     {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000076",
-      "niFornecedor": "23181735000164",
-      "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-18",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-18",
-      "dataAtualizacao": "2026-08-25T11:18:23",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-08-25T11:18:22",
       "unidadeOrgao": {
         "codigoUnidade": "152290",
         "nomeUnidade": "INST. FED. DE EDU., CIEN.E TEC. SAO FRANCISCO",
@@ -25171,29 +25125,75 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23181735000164",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
+      "anoContrato": 2026,
       "sequencialContrato": 1276,
-      "processo": "23476.000769/2026-84",
-      "tipoPessoaSubContratada": null,
       "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-08-25T11:18:22",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-08-25T11:18:23",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-18",
+      "dataVigenciaInicio": "2026-08-18",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23476.000769/2026-84",
+      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000076",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001276/2026",
+      "dataAtualizacaoGlobal": "2026-08-25T11:18:23",
+      "emendaParlamentar": null,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": null,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "EMPENHO PARA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (SUCO DE UVA TINTO INTEGRAL EM GARRAFA ESCURA, INGREDIENTE: UVA TINTA, SEM ADIÇÃO DE AÇÚCAR, SEM ADIÇÃO DE ÁGUA) PARA OS ALUNOS DO ENSINO MÉDIO INTEGRADO DO IFC CAMPUS SÃO FRANCISCO DO SUL, PE 90098/2026, PROCESSO 23476.000769/2026-84, RESPONSÁVEL VIVIAN SIEWERDT.",
       "valorInicial": 5998.77,
       "valorParcela": 5998.77,
       "valorGlobal": 5998.77,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-08-25T11:18:23",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001276/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000014",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -25202,7 +25202,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158461",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
+        "municipioNome": "Concórdia",
+        "codigoIbge": "4204301",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23047140000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1291,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-08-27T14:43:45",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-08-27T14:43:46",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-24",
+      "dataVigenciaInicio": "2026-08-24",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23351006560/2026-31",
+      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25210,44 +25261,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000456",
-      "niFornecedor": "23047140000110",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-24",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-24",
-      "dataAtualizacao": "2026-08-27T14:43:46",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-08-27T14:43:45",
+      "numeroControlePNCP": "10635424000186-2-001291/2026",
+      "dataAtualizacaoGlobal": "2026-08-27T14:43:46",
+      "emendaParlamentar": null,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS, PARA O INSTITUTO FEDERAL CATARINENSE CAMPUS ABELARDO LUZ, PE 90098/2026, SOLICITAÇÃO DE EMPENHO 23351.006650/2026-21, SETOR REQUISITANTE SISAE - CAMPUS ABELARDO LUZ, SERVIDOR REQUISITANTE EDUARDO CESAR SILVA PETRAVICIUS.",
+      "valorInicial": 50104.0,
+      "valorParcela": 50104.0,
+      "valorGlobal": 50104.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158461",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
@@ -25257,38 +25297,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1291,
-      "processo": "23351006560/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": null,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS, PARA O INSTITUTO FEDERAL CATARINENSE CAMPUS ABELARDO LUZ, PE 90098/2026, SOLICITAÇÃO DE EMPENHO 23351.006650/2026-21, SETOR REQUISITANTE SISAE - CAMPUS ABELARDO LUZ, SERVIDOR REQUISITANTE EDUARDO CESAR SILVA PETRAVICIUS.",
-      "valorInicial": 50104.0,
-      "valorParcela": 50104.0,
-      "valorGlobal": 50104.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-08-27T14:43:46",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001291/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "52333210000103",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1292,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-08-27T14:46:14",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-08-27T14:46:15",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-24",
+      "dataVigenciaInicio": "2026-08-24",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23351006560/2026-31",
+      "nomeRazaoSocialFornecedor": "NOVAX DISTRIBUIDORA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25296,44 +25347,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000457",
-      "niFornecedor": "52333210000103",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-24",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-24",
-      "dataAtualizacao": "2026-08-27T14:46:15",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "NOVAX DISTRIBUIDORA LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-08-27T14:46:14",
+      "numeroControlePNCP": "10635424000186-2-001292/2026",
+      "dataAtualizacaoGlobal": "2026-08-27T14:46:15",
+      "emendaParlamentar": null,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "AQUISICAO DE GENEROS ALIMENTICIOS, PARA O INSTITUTO FEDERAL CATARINENSE CAMPUS ABELARDO LUZ, PE 90098/2026, SOLICITACAO DE EMPENHO 23351.006650/2026-21, SETOR REQUISITANTE SISAE - CAMPUS ABELARDO LUZ, SERVIDOR REQUISITANTE EDUARDO CESAR SILVA PETRAVICIUS.",
+      "valorInicial": 2240.0,
+      "valorParcela": 2240.0,
+      "valorGlobal": 2240.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000010",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158461",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
@@ -25343,38 +25383,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1292,
-      "processo": "23351006560/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": null,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "AQUISICAO DE GENEROS ALIMENTICIOS, PARA O INSTITUTO FEDERAL CATARINENSE CAMPUS ABELARDO LUZ, PE 90098/2026, SOLICITACAO DE EMPENHO 23351.006650/2026-21, SETOR REQUISITANTE SISAE - CAMPUS ABELARDO LUZ, SERVIDOR REQUISITANTE EDUARDO CESAR SILVA PETRAVICIUS.",
-      "valorInicial": 2240.0,
-      "valorParcela": 2240.0,
-      "valorGlobal": 2240.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-08-27T14:46:15",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001292/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000010",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23047140000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1303,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-08-28T10:58:53",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-08-28T10:58:54",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-25",
+      "dataVigenciaInicio": "2026-08-25",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23351.006560/2026-31",
+      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25382,44 +25433,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000459",
-      "niFornecedor": "23047140000110",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-25",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-25",
-      "dataAtualizacao": "2026-08-28T10:58:54",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-08-28T10:58:53",
+      "numeroControlePNCP": "10635424000186-2-001303/2026",
+      "dataAtualizacaoGlobal": "2026-08-28T10:58:54",
+      "emendaParlamentar": null,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O IFC CAMPUS CONCORDIA, PE 90098/2026, SOLICITACAO DE EMPENHO 23351.006622/2026-12, SETOR REQUISITANTE CCTA. SERVIDOR REQUISITANTE THIAGO LUIZ MORETTO.",
+      "valorInicial": 28000.0,
+      "valorParcela": 28000.0,
+      "valorGlobal": 28000.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158461",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
@@ -25429,38 +25469,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1303,
-      "processo": "23351.006560/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": null,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O IFC CAMPUS CONCORDIA, PE 90098/2026, SOLICITACAO DE EMPENHO 23351.006622/2026-12, SETOR REQUISITANTE CCTA. SERVIDOR REQUISITANTE THIAGO LUIZ MORETTO.",
-      "valorInicial": 28000.0,
-      "valorParcela": 28000.0,
-      "valorGlobal": 28000.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-08-28T10:58:54",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001303/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "18694818000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1324,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-01T14:35:25",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-01T14:35:26",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-31",
+      "dataVigenciaInicio": "2026-08-31",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23351.006560/2026-31",
+      "nomeRazaoSocialFornecedor": "VGD DISTRIBUIDORA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25468,76 +25519,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000472",
-      "niFornecedor": "18694818000117",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-31",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-31",
-      "dataAtualizacao": "2026-09-01T14:35:26",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VGD DISTRIBUIDORA LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-01T14:35:25",
-      "unidadeOrgao": {
-        "codigoUnidade": "158461",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
-        "municipioNome": "Concórdia",
-        "codigoIbge": "4204301",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1324,
-      "processo": "23351.006560/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001324/2026",
+      "dataAtualizacaoGlobal": "2026-09-01T14:35:26",
+      "emendaParlamentar": null,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": null,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS, PARA O IFC CAMPUS ABELARDO LUZ, PE 90098/2026, SOLICITAÇÃO DE EMPENHO 23351.006760/2026-93, SETOR REQUISITANTE SISAE, SERVIDOR REQUISITANTE: EDUARDO CESAR SILVA PETRAVICIUS.",
       "valorInicial": 3480.0,
       "valorParcela": 3480.0,
       "valorGlobal": 3480.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-01T14:35:26",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001324/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000015",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -25546,7 +25546,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158460",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CAMBORIU",
+        "municipioNome": "Camboriú",
+        "codigoIbge": "4203204",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "65546879000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1347,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-04T13:16:49",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-04T13:17:10",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-20",
+      "dataVigenciaInicio": "2026-08-20",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23350.002871/2026-31",
+      "nomeRazaoSocialFornecedor": "VICENH INDUSTRIA E COMERCIO DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25554,44 +25605,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000244",
-      "niFornecedor": "65546879000117",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-20",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-20",
-      "dataAtualizacao": "2026-09-04T13:17:10",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VICENH INDUSTRIA E COMERCIO DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-04T13:16:49",
+      "numeroControlePNCP": "10635424000186-2-001347/2026",
+      "dataAtualizacaoGlobal": "2026-09-04T13:17:10",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
+      "valorInicial": 724.1,
+      "valorParcela": 724.1,
+      "valorGlobal": 724.1,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000012",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158460",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CAMBORIU",
@@ -25601,38 +25641,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1347,
-      "processo": "23350.002871/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
-      "valorInicial": 724.1,
-      "valorParcela": 724.1,
-      "valorGlobal": 724.1,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-04T13:17:10",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001347/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000012",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23181735000164",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1348,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-04T13:17:28",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-04T13:17:40",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-20",
+      "dataVigenciaInicio": "2026-08-20",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23350.002871/2026-3",
+      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25640,76 +25691,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000242",
-      "niFornecedor": "23181735000164",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-20",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-20",
-      "dataAtualizacao": "2026-09-04T13:17:40",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-04T13:17:28",
-      "unidadeOrgao": {
-        "codigoUnidade": "158460",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CAMBORIU",
-        "municipioNome": "Camboriú",
-        "codigoIbge": "4203204",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1348,
-      "processo": "23350.002871/2026-3",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001348/2026",
+      "dataAtualizacaoGlobal": "2026-09-04T13:17:40",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
       "valorInicial": 5415.71,
       "valorParcela": 5415.71,
       "valorGlobal": 5415.71,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-04T13:17:40",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001348/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000014",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -25718,7 +25718,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158458",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
+        "municipioNome": "Rio do Sul",
+        "codigoIbge": "4214805",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23047140000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1332,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-03T09:06:39",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-03T09:06:40",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-13",
+      "dataVigenciaInicio": "2026-08-13",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353000803202615",
+      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25726,76 +25777,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000290",
-      "niFornecedor": "23047140000110",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-13",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-13",
-      "dataAtualizacao": "2026-09-03T09:06:40",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-03T09:06:39",
-      "unidadeOrgao": {
-        "codigoUnidade": "158458",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
-        "municipioNome": "Rio do Sul",
-        "codigoIbge": "4214805",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1332,
-      "processo": "23353000803202615",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001332/2026",
+      "dataAtualizacaoGlobal": "2026-09-03T09:06:40",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "PE 90098/2026- AQUISIÇÃO DE GENEROS ALIMENTÍCIOS. PROCESSO 23353.000803/2026-15. \r\nSOLICITANTE: DAP",
       "valorInicial": 61300.0,
       "valorParcela": 61300.0,
       "valorGlobal": 61300.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-03T09:06:40",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001332/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -25804,7 +25804,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158461",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
+        "municipioNome": "Concórdia",
+        "codigoIbge": "4204301",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23047140000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1365,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-10T11:03:33",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-29T14:07:37",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-09",
+      "dataVigenciaInicio": "2026-09-09",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23351.006560/2026-31",
+      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25812,76 +25863,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000482",
-      "niFornecedor": "23047140000110",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-09",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-09",
-      "dataAtualizacao": "2026-10-29T14:07:37",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-10T11:03:33",
-      "unidadeOrgao": {
-        "codigoUnidade": "158461",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
-        "municipioNome": "Concórdia",
-        "codigoIbge": "4204301",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1365,
-      "processo": "23351.006560/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001365/2026",
+      "dataAtualizacaoGlobal": "2026-10-29T14:07:37",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O IFC CAMPUS CONCORDIA, PE 90098/2026, SOLICITACAO DE EMPENHO 23351.007074/2026-30, SETOR REQUISITANTE CCTA. SERVIDOR REQUISITANTE THIAGO LUIZ MORETTO.",
       "valorInicial": 39000.0,
       "valorParcela": 39000.0,
       "valorGlobal": 39000.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-29T14:07:37",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001365/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -25890,7 +25890,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158458",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
+        "municipioNome": "Rio do Sul",
+        "codigoIbge": "4214805",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "52333210000103",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1373,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-14T11:09:57",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-16T05:33:17",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-03",
+      "dataVigenciaInicio": "2026-09-03",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "NOVAX DISTRIBUIDORA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25898,44 +25949,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000300",
-      "niFornecedor": "52333210000103",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-03",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-03",
-      "dataAtualizacao": "2026-09-16T05:33:17",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "NOVAX DISTRIBUIDORA LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-14T11:09:57",
+      "numeroControlePNCP": "10635424000186-2-001373/2026",
+      "dataAtualizacaoGlobal": "2026-09-16T05:33:17",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
+      "valorInicial": 511.8,
+      "valorParcela": 511.8,
+      "valorGlobal": 511.8,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000010",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158458",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
@@ -25945,38 +25985,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1373,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
-      "valorInicial": 511.8,
-      "valorParcela": 511.8,
-      "valorGlobal": 511.8,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-16T05:33:17",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001373/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000010",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "18694818000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1406,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-16T15:00:05",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-16T15:00:11",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-03",
+      "dataVigenciaInicio": "2026-09-03",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "VGD DISTRIBUIDORA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -25984,76 +26035,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000302",
-      "niFornecedor": "18694818000117",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-03",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-03",
-      "dataAtualizacao": "2026-09-16T15:00:11",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VGD DISTRIBUIDORA LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-16T15:00:05",
-      "unidadeOrgao": {
-        "codigoUnidade": "158458",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
-        "municipioNome": "Rio do Sul",
-        "codigoIbge": "4214805",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1406,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001406/2026",
+      "dataAtualizacaoGlobal": "2026-09-16T15:00:11",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
       "valorInicial": 704.16,
       "valorParcela": 704.16,
       "valorGlobal": 704.16,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-16T15:00:11",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001406/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000008",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -26062,7 +26062,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158461",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
+        "municipioNome": "Concórdia",
+        "codigoIbge": "4204301",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23047140000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1444,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-23T11:35:17",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-11-06T16:27:31",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-18",
+      "dataVigenciaInicio": "2026-09-18",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23351.006560/2026-31",
+      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26070,44 +26121,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000496",
-      "niFornecedor": "23047140000110",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-18",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-18",
-      "dataAtualizacao": "2026-11-06T16:27:31",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-23T11:35:17",
+      "numeroControlePNCP": "10635424000186-2-001444/2026",
+      "dataAtualizacaoGlobal": "2026-11-06T16:27:31",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O IFC CAMPUS CONCORDIA, PE 90098/2026, SOLICITACAO DE EMPENHO 23351.007086/2026-64, SETOR REQUISITANTE SETOR DE ALIMENTAÇÃO E NUTRIÇÃO. SERVIDORAS REQUISITANTES FRANCIELI BIZZOTTO/SOFIA SCHULTZ.",
+      "valorInicial": 71110.0,
+      "valorParcela": 71110.0,
+      "valorGlobal": 71110.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158461",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
@@ -26117,38 +26157,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1444,
-      "processo": "23351.006560/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O IFC CAMPUS CONCORDIA, PE 90098/2026, SOLICITACAO DE EMPENHO 23351.007086/2026-64, SETOR REQUISITANTE SETOR DE ALIMENTAÇÃO E NUTRIÇÃO. SERVIDORAS REQUISITANTES FRANCIELI BIZZOTTO/SOFIA SCHULTZ.",
-      "valorInicial": 71110.0,
-      "valorParcela": 71110.0,
-      "valorGlobal": 71110.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-11-06T16:27:31",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001444/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "18694818000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1445,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-23T11:35:22",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-23T11:35:22",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-18",
+      "dataVigenciaInicio": "2026-09-18",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23351.006560/2026-31",
+      "nomeRazaoSocialFornecedor": "VGD DISTRIBUIDORA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26156,76 +26207,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000497",
-      "niFornecedor": "18694818000117",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-18",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-18",
-      "dataAtualizacao": "2026-09-23T11:35:22",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VGD DISTRIBUIDORA LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-23T11:35:22",
-      "unidadeOrgao": {
-        "codigoUnidade": "158461",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CONCORDIA",
-        "municipioNome": "Concórdia",
-        "codigoIbge": "4204301",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1445,
-      "processo": "23351.006560/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001445/2026",
+      "dataAtualizacaoGlobal": "2026-09-23T11:35:22",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "AQUISICAO DE GENEROS ALIMENTICIOS PARA O IFC CAMPUS CONCORDIA, PE 90098/2026, SOLICITACAO DE EMPENHO 23351.007086/2026-64, SETOR REQUISITANTE SETOR DE ALIMENTAÇÃO E NUTRIÇÃO. SERVIDORAS REQUISITANTES FRANCIELI BIZZOTTO/SOFIA SCHULTZ.",
       "valorInicial": 2550.0,
       "valorParcela": 2550.0,
       "valorGlobal": 2550.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-23T11:35:22",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001445/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000008",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -26234,7 +26234,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158458",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
+        "municipioNome": "Rio do Sul",
+        "codigoIbge": "4214805",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23181735000164",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1461,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-25T10:49:52",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-25T10:49:54",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-04",
+      "dataVigenciaInicio": "2026-09-04",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26242,44 +26293,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000304",
-      "niFornecedor": "23181735000164",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-04",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-04",
-      "dataAtualizacao": "2026-09-25T10:49:54",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-25T10:49:52",
+      "numeroControlePNCP": "10635424000186-2-001461/2026",
+      "dataAtualizacaoGlobal": "2026-09-25T10:49:54",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
+      "valorInicial": 1097.68,
+      "valorParcela": 1097.68,
+      "valorGlobal": 1097.68,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000014",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158458",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
@@ -26289,38 +26329,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1461,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
-      "valorInicial": 1097.68,
-      "valorParcela": 1097.68,
-      "valorGlobal": 1097.68,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-25T10:49:54",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001461/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000014",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "50644308000148",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1447,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-24T08:52:35",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-24T08:52:45",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-03",
+      "dataVigenciaInicio": "2026-09-03",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "ELANA DE OLIVEIRA SIMOES LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26328,44 +26379,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000297",
-      "niFornecedor": "50644308000148",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-03",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-03",
-      "dataAtualizacao": "2026-09-24T08:52:45",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "ELANA DE OLIVEIRA SIMOES LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-24T08:52:35",
+      "numeroControlePNCP": "10635424000186-2-001447/2026",
+      "dataAtualizacaoGlobal": "2026-09-24T08:52:45",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
+      "valorInicial": 95.04,
+      "valorParcela": 95.04,
+      "valorGlobal": 95.04,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000005",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158458",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
@@ -26375,38 +26415,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1447,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
-      "valorInicial": 95.04,
-      "valorParcela": 95.04,
-      "valorGlobal": 95.04,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-24T08:52:45",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001447/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000005",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "65546879000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1459,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-25T09:18:46",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-09-25T09:18:52",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-04",
+      "dataVigenciaInicio": "2026-09-04",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26414,76 +26465,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000306",
-      "niFornecedor": "65546879000117",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-04",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-04",
-      "dataAtualizacao": "2026-09-25T09:18:52",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-25T09:18:46",
-      "unidadeOrgao": {
-        "codigoUnidade": "158458",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
-        "municipioNome": "Rio do Sul",
-        "codigoIbge": "4214805",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1459,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001459/2026",
+      "dataAtualizacaoGlobal": "2026-09-25T09:18:52",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
       "valorInicial": 5441.2,
       "valorParcela": 5441.2,
       "valorGlobal": 5441.2,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-09-25T09:18:52",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001459/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000012",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -26492,52 +26492,6 @@
       "consome_saldo": true
     },
     {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000243",
-      "niFornecedor": "05037980000110",
-      "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-08-20",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-20",
-      "dataAtualizacao": "2026-10-15T11:32:15",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "S.O.S ALIMENTOS E TRANSPORTES LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-09-30T09:27:53",
       "unidadeOrgao": {
         "codigoUnidade": "158460",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CAMBORIU",
@@ -26547,29 +26501,75 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "05037980000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
+      "anoContrato": 2026,
       "sequencialContrato": 1478,
-      "processo": "23350.002871/2026-3",
-      "tipoPessoaSubContratada": null,
       "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-09-30T09:27:53",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-15T11:32:15",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-20",
+      "dataVigenciaInicio": "2026-08-20",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23350.002871/2026-3",
+      "nomeRazaoSocialFornecedor": "S.O.S ALIMENTOS E TRANSPORTES LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000243",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001478/2026",
+      "dataAtualizacaoGlobal": "2026-10-15T11:32:15",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
       "valorInicial": 668.0,
       "valorParcela": 668.0,
       "valorGlobal": 668.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-15T11:32:15",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001478/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000007",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -26578,7 +26578,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158462",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS SANTA ROSA SUL",
+        "municipioNome": "Santa Rosa do Sul",
+        "codigoIbge": "4215653",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "65546879000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1502,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-05T17:29:17",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-05T17:29:17",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-08",
+      "dataVigenciaInicio": "2026-09-08",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23354.003767/2026-23",
+      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26586,44 +26637,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000292",
-      "niFornecedor": "65546879000117",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-08",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-08",
-      "dataAtualizacao": "2026-10-05T17:29:17",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-05T17:29:17",
+      "numeroControlePNCP": "10635424000186-2-001502/2026",
+      "dataAtualizacaoGlobal": "2026-10-05T17:29:17",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "EMPENHO PARA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS CONFORME ADESÃO INTERNA Nº 117/2026 AO PREGÃO Nº 90098/2026 (IFC RIO DO SUL) PARA ATENDER AS NECESSIDADES DOS IFC CAMPUS SANTA ROSA DO SUL",
+      "valorInicial": 15639.0,
+      "valorParcela": 15639.0,
+      "valorGlobal": 15639.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000012",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158462",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS SANTA ROSA SUL",
@@ -26633,38 +26673,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1502,
-      "processo": "23354.003767/2026-23",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "EMPENHO PARA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS CONFORME ADESÃO INTERNA Nº 117/2026 AO PREGÃO Nº 90098/2026 (IFC RIO DO SUL) PARA ATENDER AS NECESSIDADES DOS IFC CAMPUS SANTA ROSA DO SUL",
-      "valorInicial": 15639.0,
-      "valorParcela": 15639.0,
-      "valorGlobal": 15639.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-05T17:29:17",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001502/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000012",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23047140000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1503,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-05T17:35:46",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-11-13T13:57:48",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-08",
+      "dataVigenciaInicio": "2026-09-08",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23354.003767/2026-23",
+      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26672,76 +26723,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000291",
-      "niFornecedor": "23047140000110",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-08",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-08",
-      "dataAtualizacao": "2026-11-13T13:57:48",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-05T17:35:46",
-      "unidadeOrgao": {
-        "codigoUnidade": "158462",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS SANTA ROSA SUL",
-        "municipioNome": "Santa Rosa do Sul",
-        "codigoIbge": "4215653",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1503,
-      "processo": "23354.003767/2026-23",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001503/2026",
+      "dataAtualizacaoGlobal": "2026-11-13T13:57:48",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "EMPENHO PARA AQUISIÇÃO DE CARNES CONFORME ADESÃO INTERNA Nº 117/2026 AO PREGÃO Nº 90098/2026 (IFC RIO DO SUL) PARA ATENDER AS NECESSIDADES DO IFC CAMPUS SANTA ROSA DO SUL                - VERIFICAR CRONOGRAMA DE ENTREGA",
       "valorInicial": 68130.0,
       "valorParcela": 68130.0,
       "valorGlobal": 68130.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-11-13T13:57:48",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001503/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -26750,7 +26750,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158458",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
+        "municipioNome": "Rio do Sul",
+        "codigoIbge": "4214805",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "52333210000103",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1540,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-15T10:54:24",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-15T10:54:24",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-10-08",
+      "dataVigenciaInicio": "2026-10-08",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "NOVAX DISTRIBUIDORA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26758,44 +26809,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000347",
-      "niFornecedor": "52333210000103",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-10-08",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-10-08",
-      "dataAtualizacao": "2026-10-15T10:54:24",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "NOVAX DISTRIBUIDORA LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-15T10:54:24",
+      "numeroControlePNCP": "10635424000186-2-001540/2026",
+      "dataAtualizacaoGlobal": "2026-10-15T10:54:24",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
+      "valorInicial": 511.8,
+      "valorParcela": 511.8,
+      "valorGlobal": 511.8,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000010",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158458",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
@@ -26805,38 +26845,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1540,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
-      "valorInicial": 511.8,
-      "valorParcela": 511.8,
-      "valorGlobal": 511.8,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-15T10:54:24",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001540/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000010",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "23047140000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1538,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-14T13:29:22",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-14T13:29:22",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-03",
+      "dataVigenciaInicio": "2026-09-03",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26844,44 +26895,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000296",
-      "niFornecedor": "23047140000110",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-03",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-03",
-      "dataAtualizacao": "2026-10-14T13:29:22",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "DIALTA DISTRIBUIDORA DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-14T13:29:22",
+      "numeroControlePNCP": "10635424000186-2-001538/2026",
+      "dataAtualizacaoGlobal": "2026-10-14T13:29:22",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
+      "valorInicial": 38815.0,
+      "valorParcela": 38815.0,
+      "valorGlobal": 38815.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158458",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
@@ -26891,38 +26931,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1538,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
-      "valorInicial": 38815.0,
-      "valorParcela": 38815.0,
-      "valorGlobal": 38815.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-14T13:29:22",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001538/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000006",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "05037980000110",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1531,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-13T09:35:23",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-13T09:35:24",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-03",
+      "dataVigenciaInicio": "2026-09-03",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "S.O.S ALIMENTOS E TRANSPORTES LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -26930,44 +26981,33 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000301",
-      "niFornecedor": "05037980000110",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-03",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-03",
-      "dataAtualizacao": "2026-10-13T09:35:24",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "S.O.S ALIMENTOS E TRANSPORTES LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-13T09:35:23",
+      "numeroControlePNCP": "10635424000186-2-001531/2026",
+      "dataAtualizacaoGlobal": "2026-10-13T09:35:24",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
+      "valorInicial": 9528.0,
+      "valorParcela": 9528.0,
+      "valorGlobal": 9528.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000007",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158458",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
@@ -26977,38 +27017,49 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1531,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
-      "valorInicial": 9528.0,
-      "valorParcela": 9528.0,
-      "valorGlobal": 9528.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-13T09:35:24",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001531/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000007",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "13303499000158",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1543,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-15T12:07:35",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-15T12:07:36",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-03",
+      "dataVigenciaInicio": "2026-09-03",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "NOVA COMERCIAL LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -27016,76 +27067,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000299",
-      "niFornecedor": "13303499000158",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-03",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-03",
-      "dataAtualizacao": "2026-10-15T12:07:36",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "NOVA COMERCIAL LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-15T12:07:35",
-      "unidadeOrgao": {
-        "codigoUnidade": "158458",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
-        "municipioNome": "Rio do Sul",
-        "codigoIbge": "4214805",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1543,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001543/2026",
+      "dataAtualizacaoGlobal": "2026-10-15T12:07:36",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
       "valorInicial": 19194.0,
       "valorParcela": 19194.0,
       "valorGlobal": 19194.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-15T12:07:36",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001543/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000009",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -27094,52 +27094,6 @@
       "consome_saldo": true
     },
     {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000252",
-      "niFornecedor": "65546879000117",
-      "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-24",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-24",
-      "dataAtualizacao": "2026-10-19T09:50:40",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-19T09:50:40",
       "unidadeOrgao": {
         "codigoUnidade": "158459",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS ARAQUARI",
@@ -27149,29 +27103,75 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "65546879000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
+      "anoContrato": 2026,
       "sequencialContrato": 1567,
-      "processo": "23349.004018/2026-92",
-      "tipoPessoaSubContratada": null,
       "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-19T09:50:40",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-19T09:50:40",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-24",
+      "dataVigenciaInicio": "2026-09-24",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23349.004018/2026-92",
+      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000252",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001567/2026",
+      "dataAtualizacaoGlobal": "2026-10-19T09:50:40",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "EMPENHO PARA AQUISICAO DE GENEROS ALIMENTICIOS PARA ATENDER AS NECESSIDADES DO INSTITUTO FEDERAL CATARINENS - CAMPUS ARAQUARI. PREGAO ELETRONICO (SRP) Nº 90098/2026. ADESAO INTERNA Nº 145/2026. REQUISITANTE: AGROINDUSTRIA. FISCAIS: MONICA OLIVEIRA REIS.",
       "valorInicial": 210.0,
       "valorParcela": 210.0,
       "valorGlobal": 210.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-19T09:50:40",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001567/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000012",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -27180,7 +27180,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158460",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CAMBORIU",
+        "municipioNome": "Camboriú",
+        "codigoIbge": "4203204",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "52333210000103",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1563,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-16T14:23:40",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-16T14:23:40",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-16",
+      "dataVigenciaInicio": "2026-09-16",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23350.002871/2026-31",
+      "nomeRazaoSocialFornecedor": "NOVAX DISTRIBUIDORA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -27188,76 +27239,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000269",
-      "niFornecedor": "52333210000103",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-16",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-16",
-      "dataAtualizacao": "2026-10-16T14:23:40",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "NOVAX DISTRIBUIDORA LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-16T14:23:40",
-      "unidadeOrgao": {
-        "codigoUnidade": "158460",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CAMBORIU",
-        "municipioNome": "Camboriú",
-        "codigoIbge": "4203204",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1563,
-      "processo": "23350.002871/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001563/2026",
+      "dataAtualizacaoGlobal": "2026-10-16T14:23:40",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
       "valorInicial": 5444.1,
       "valorParcela": 5444.1,
       "valorGlobal": 5444.1,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-16T14:23:40",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001563/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000010",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -27266,7 +27266,58 @@
       "consome_saldo": true
     },
     {
+      "unidadeOrgao": {
+        "codigoUnidade": "158458",
+        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
+        "municipioNome": "Rio do Sul",
+        "codigoIbge": "4214805",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "unidadeSubRogada": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "65546879000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
       "anoContrato": 2026,
+      "sequencialContrato": 1593,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-23T09:48:42",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-10-23T09:48:42",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-10-08",
+      "dataVigenciaInicio": "2026-10-08",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
       "tipoContrato": {
         "id": 7,
         "nome": "Empenho",
@@ -27274,76 +27325,25 @@
         "statusAtivo": true
       },
       "numeroContratoEmpenho": "2026NE000348",
-      "niFornecedor": "65546879000117",
       "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-10-08",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-10-08",
-      "dataAtualizacao": "2026-10-23T09:48:42",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-23T09:48:42",
-      "unidadeOrgao": {
-        "codigoUnidade": "158458",
-        "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
-        "municipioNome": "Rio do Sul",
-        "codigoIbge": "4214805",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1593,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
+      "numeroControlePNCP": "10635424000186-2-001593/2026",
+      "dataAtualizacaoGlobal": "2026-10-23T09:48:42",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
       "valorInicial": 13788.4,
       "valorParcela": 13788.4,
       "valorGlobal": 13788.4,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-23T09:48:42",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001593/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000012",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",
@@ -27352,52 +27352,6 @@
       "consome_saldo": true
     },
     {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000268",
-      "niFornecedor": "18694818000117",
-      "niFornecedorSubContratado": null,
-      "orgaoEntidade": {
-        "cnpj": "10635424000186",
-        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
-        "esferaId": "F",
-        "poderId": "E"
-      },
-      "dataAssinatura": "2026-09-16",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-16",
-      "dataAtualizacao": "2026-10-27T09:24:49",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "VGD DISTRIBUIDORA LTDA",
-      "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-10-27T09:24:49",
       "unidadeOrgao": {
         "codigoUnidade": "158460",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CAMBORIU",
@@ -27407,74 +27361,27 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1609,
-      "processo": "23350.002871/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
-      "valorInicial": 2158.2,
-      "valorParcela": 2158.2,
-      "valorGlobal": 2158.2,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-27T09:24:49",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001609/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000008",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000349",
-      "niFornecedor": "23181735000164",
-      "niFornecedorSubContratado": null,
       "orgaoEntidade": {
         "cnpj": "10635424000186",
         "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
         "esferaId": "F",
         "poderId": "E"
       },
-      "dataAssinatura": "2026-10-13",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-10-13",
-      "dataAtualizacao": "2026-10-29T11:14:46",
+      "orgaoSubRogado": null,
+      "niFornecedor": "18694818000117",
       "tipoPessoa": "PJ",
       "categoriaProcesso": {
         "id": 2,
         "nome": "Compras"
       },
-      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
-      "orgaoSubRogado": null,
+      "anoContrato": 2026,
+      "sequencialContrato": 1609,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-27T09:24:49",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
       "unidadeOrgaoParteEnvolvida": {
         "codigoUnidade": "158125",
         "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
@@ -27483,7 +27390,54 @@
         "ufSigla": "SC",
         "ufNome": "Santa Catarina"
       },
-      "dataPublicacaoPncp": "2026-10-29T11:14:43",
+      "dataAtualizacao": "2026-10-27T09:24:49",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-16",
+      "dataVigenciaInicio": "2026-09-16",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23350.002871/2026-31",
+      "nomeRazaoSocialFornecedor": "VGD DISTRIBUIDORA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000268",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001609/2026",
+      "dataAtualizacaoGlobal": "2026-10-27T09:24:49",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
+      "valorInicial": 2158.2,
+      "valorParcela": 2158.2,
+      "valorGlobal": 2158.2,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000008",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158458",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
@@ -27493,74 +27447,27 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1642,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
-      "valorInicial": 2999.0,
-      "valorParcela": 2999.0,
-      "valorGlobal": 2999.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-29T11:14:46",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001642/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000014",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000225",
-      "niFornecedor": "23181735000164",
-      "niFornecedorSubContratado": null,
       "orgaoEntidade": {
         "cnpj": "10635424000186",
         "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
         "esferaId": "F",
         "poderId": "E"
       },
-      "dataAssinatura": "2026-10-19",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-10-19",
-      "dataAtualizacao": "2026-10-29T11:36:09",
+      "orgaoSubRogado": null,
+      "niFornecedor": "23181735000164",
       "tipoPessoa": "PJ",
       "categoriaProcesso": {
         "id": 2,
         "nome": "Compras"
       },
-      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
-      "orgaoSubRogado": null,
+      "anoContrato": 2026,
+      "sequencialContrato": 1642,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-29T11:14:43",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
       "unidadeOrgaoParteEnvolvida": {
         "codigoUnidade": "158125",
         "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
@@ -27569,7 +27476,54 @@
         "ufSigla": "SC",
         "ufNome": "Santa Catarina"
       },
-      "dataPublicacaoPncp": "2026-10-29T09:41:15",
+      "dataAtualizacao": "2026-10-29T11:14:46",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-10-13",
+      "dataVigenciaInicio": "2026-10-13",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000349",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001642/2026",
+      "dataAtualizacaoGlobal": "2026-10-29T11:14:46",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
+      "valorInicial": 2999.0,
+      "valorParcela": 2999.0,
+      "valorGlobal": 2999.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000014",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158379",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS VIDEIRA",
@@ -27579,74 +27533,27 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1640,
-      "processo": "23352.003253/2026-98",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA O CAMPUS VIDEIRA ORIUNDO DO PE 90098/2026, CONFORME DESPACHO Nº 362/2026 - DAP/VID (PROCESSO GERENCIADO PELO IFC CAMPUS RIO DO SUL, UASG 158125, PROCESSO ORIGINAL Nº 23353.000803/2026-15).",
-      "valorInicial": 2879.04,
-      "valorParcela": 2879.04,
-      "valorGlobal": 2879.04,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-10-29T11:36:09",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001640/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000014",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000298",
-      "niFornecedor": "10626630000120",
-      "niFornecedorSubContratado": null,
       "orgaoEntidade": {
         "cnpj": "10635424000186",
         "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
         "esferaId": "F",
         "poderId": "E"
       },
-      "dataAssinatura": "2026-09-03",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-09-03",
-      "dataAtualizacao": "2026-11-05T13:40:41",
+      "orgaoSubRogado": null,
+      "niFornecedor": "23181735000164",
       "tipoPessoa": "PJ",
       "categoriaProcesso": {
         "id": 2,
         "nome": "Compras"
       },
-      "nomeRazaoSocialFornecedor": "MANAIM COMERCIAL LTDA",
-      "orgaoSubRogado": null,
+      "anoContrato": 2026,
+      "sequencialContrato": 1640,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-10-29T09:41:15",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
       "unidadeOrgaoParteEnvolvida": {
         "codigoUnidade": "158125",
         "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
@@ -27655,7 +27562,54 @@
         "ufSigla": "SC",
         "ufNome": "Santa Catarina"
       },
-      "dataPublicacaoPncp": "2026-11-05T13:40:40",
+      "dataAtualizacao": "2026-10-29T11:36:09",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-10-19",
+      "dataVigenciaInicio": "2026-10-19",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23352.003253/2026-98",
+      "nomeRazaoSocialFornecedor": "NATURESSEN LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000225",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001640/2026",
+      "dataAtualizacaoGlobal": "2026-10-29T11:36:09",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA O CAMPUS VIDEIRA ORIUNDO DO PE 90098/2026, CONFORME DESPACHO Nº 362/2026 - DAP/VID (PROCESSO GERENCIADO PELO IFC CAMPUS RIO DO SUL, UASG 158125, PROCESSO ORIGINAL Nº 23353.000803/2026-15).",
+      "valorInicial": 2879.04,
+      "valorParcela": 2879.04,
+      "valorGlobal": 2879.04,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000014",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158458",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS RIO DO SUL",
@@ -27665,74 +27619,27 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1653,
-      "processo": "23353.000803/2026-15",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
-      "valorInicial": 1485.0,
-      "valorParcela": 1485.0,
-      "valorGlobal": 1485.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-11-05T13:40:41",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001653/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000003",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000233",
-      "niFornecedor": "58329006000197",
-      "niFornecedorSubContratado": null,
       "orgaoEntidade": {
         "cnpj": "10635424000186",
         "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
         "esferaId": "F",
         "poderId": "E"
       },
-      "dataAssinatura": "2026-08-10",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-08-10",
-      "dataAtualizacao": "2026-08-20T08:38:39",
+      "orgaoSubRogado": null,
+      "niFornecedor": "10626630000120",
       "tipoPessoa": "PJ",
       "categoriaProcesso": {
         "id": 2,
         "nome": "Compras"
       },
-      "nomeRazaoSocialFornecedor": "POLO DISTRIBUIDORA DE ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
+      "anoContrato": 2026,
+      "sequencialContrato": 1653,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-11-05T13:40:40",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
       "unidadeOrgaoParteEnvolvida": {
         "codigoUnidade": "158125",
         "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
@@ -27741,7 +27648,54 @@
         "ufSigla": "SC",
         "ufNome": "Santa Catarina"
       },
-      "dataPublicacaoPncp": "2026-08-20T08:38:39",
+      "dataAtualizacao": "2026-11-05T13:40:41",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-09-03",
+      "dataVigenciaInicio": "2026-09-03",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23353.000803/2026-15",
+      "nomeRazaoSocialFornecedor": "MANAIM COMERCIAL LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000298",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001653/2026",
+      "dataAtualizacaoGlobal": "2026-11-05T13:40:41",
+      "emendaParlamentar": false,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "PE 90098/2026 - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS",
+      "valorInicial": 1485.0,
+      "valorParcela": 1485.0,
+      "valorGlobal": 1485.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000003",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158460",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS CAMBORIU",
@@ -27751,74 +27705,27 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
-      "sequencialContrato": 1229,
-      "processo": "23350.002871/2026-31",
-      "tipoPessoaSubContratada": null,
-      "numeroRetificacao": 0,
-      "receita": false,
-      "numeroParcelas": 1,
-      "temRemanejamento": false,
-      "emendaParlamentar": null,
-      "nomeFornecedorSubContratado": null,
-      "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
-      "valorInicial": 4950.0,
-      "valorParcela": 4950.0,
-      "valorGlobal": 4950.0,
-      "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-08-20T08:38:39",
-      "identificadorCipi": null,
-      "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001229/2026",
-      "usuarioNome": "Contratos.gov.br",
-      "codigoPaisFornecedor": null,
-      "numeroControlePncpAta": "10635424000186-1-000115/2026-000004",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
-      "origem": "pncp",
-      "vinculo": "pncp",
-      "confianca": "alta",
-      "fruto_adesao": false,
-      "origem_organ": "original",
-      "consome_saldo": true
-    },
-    {
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000266",
-      "niFornecedor": "65546879000117",
-      "niFornecedorSubContratado": null,
       "orgaoEntidade": {
         "cnpj": "10635424000186",
         "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
         "esferaId": "F",
         "poderId": "E"
       },
-      "dataAssinatura": "2026-10-14",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-10-14",
-      "dataAtualizacao": "2026-11-12T15:41:56",
+      "orgaoSubRogado": null,
+      "niFornecedor": "58329006000197",
       "tipoPessoa": "PJ",
       "categoriaProcesso": {
         "id": 2,
         "nome": "Compras"
       },
-      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
-      "orgaoSubRogado": null,
+      "anoContrato": 2026,
+      "sequencialContrato": 1229,
+      "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-08-20T08:38:39",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
       "unidadeOrgaoParteEnvolvida": {
         "codigoUnidade": "158125",
         "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
@@ -27827,7 +27734,54 @@
         "ufSigla": "SC",
         "ufNome": "Santa Catarina"
       },
-      "dataPublicacaoPncp": "2026-11-12T15:36:03",
+      "dataAtualizacao": "2026-08-20T08:38:39",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-08-10",
+      "dataVigenciaInicio": "2026-08-10",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23350.002871/2026-31",
+      "nomeRazaoSocialFornecedor": "POLO DISTRIBUIDORA DE ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000233",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001229/2026",
+      "dataAtualizacaoGlobal": "2026-08-20T08:38:39",
+      "emendaParlamentar": null,
+      "receita": false,
+      "numeroParcelas": 1,
+      "temRemanejamento": false,
+      "nomeFornecedorSubContratado": null,
+      "objetoContrato": "EMPENHO PARA ATENDER DESPESA COM AQUISICAO DE GENEROS ALIMENTICIOS - PNAE - PARA O IFC CAMPUS CAMBORIU, CONFORME PEP 95/2026 - PREGAO 90098/2026.",
+      "valorInicial": 4950.0,
+      "valorParcela": 4950.0,
+      "valorGlobal": 4950.0,
+      "valorAcumulado": null,
+      "identificadorCipi": null,
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
+      "codigoPaisFornecedor": null,
+      "numeroControlePncpAta": "10635424000186-1-000115/2026-000004",
+      "origem": "pncp",
+      "vinculo": "pncp",
+      "confianca": "alta",
+      "fruto_adesao": false,
+      "origem_organ": "original",
+      "consome_saldo": true
+    },
+    {
       "unidadeOrgao": {
         "codigoUnidade": "158459",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS ARAQUARI",
@@ -27837,29 +27791,75 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
+      "orgaoEntidade": {
+        "cnpj": "10635424000186",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
+        "esferaId": "F",
+        "poderId": "E"
+      },
+      "orgaoSubRogado": null,
+      "niFornecedor": "65546879000117",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
+      "anoContrato": 2026,
       "sequencialContrato": 1685,
-      "processo": "23349.004018/2026-92",
-      "tipoPessoaSubContratada": null,
       "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-11-12T15:36:03",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-11-12T15:41:56",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-10-14",
+      "dataVigenciaInicio": "2026-10-14",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23349.004018/2026-92",
+      "nomeRazaoSocialFornecedor": "VICENH ALIMENTOS LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000266",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001685/2026",
+      "dataAtualizacaoGlobal": "2026-11-12T15:41:56",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
       "temRemanejamento": false,
-      "emendaParlamentar": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "EMPENHO PARA AQUISICAO DE GENEROS ALIMENTICIOS PARA ATENDER AS NECESSIDADES DO IFC - CAMPUS ARAQUARI VIA ALIMENTACAO ESCOLAR - PNAE/2026. ADESAO INTERNA Nº 145/2026 - 23349.004018/2026-92 - PREGAO ELETRONICO Nº 90098/2026. CONFORME MEMORANDO ELETRONICO Nº 80.2026 - CPALM.ARA. FISCAIS: EDINELSON SOUA / MARIO LUIZ MADEIRA FERREIRA.",
       "valorInicial": 4041.0,
       "valorParcela": 4041.0,
       "valorGlobal": 4041.0,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-11-12T15:41:56",
       "identificadorCipi": null,
       "urlCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001685/2026",
       "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000115/2026-000012",
-      "numeroControlePncpCompra": "10635424000186-1-000115/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",

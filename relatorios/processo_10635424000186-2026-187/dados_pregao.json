@@ -4411,53 +4411,13 @@
   "cache_reutilizado": true,
   "empenhos": [
     {
-      "usuarioNome": "Contratos.gov.br",
-      "anoContrato": 2026,
-      "tipoContrato": {
-        "id": 7,
-        "nome": "Empenho",
-        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
-        "statusAtivo": true
-      },
-      "numeroContratoEmpenho": "2026NE000236",
-      "niFornecedor": "46676590000259",
-      "niFornecedorSubContratado": null,
       "orgaoEntidade": {
         "cnpj": "10635424000186",
         "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE",
         "esferaId": "F",
         "poderId": "E"
       },
-      "dataAssinatura": "2026-11-05",
-      "dataVigenciaFim": "2026-12-31",
-      "tipoParteEnvolvida": {
-        "id": 1,
-        "nome": "Gerenciadora",
-        "descricao": null
-      },
-      "orgaoParteEnvolvida": {
-        "cnpj": "10635424000186",
-        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
-      },
-      "frutoAdesao": false,
-      "dataVigenciaInicio": "2026-11-05",
-      "dataAtualizacao": "2026-11-13T21:16:57",
-      "tipoPessoa": "PJ",
-      "categoriaProcesso": {
-        "id": 2,
-        "nome": "Compras"
-      },
-      "nomeRazaoSocialFornecedor": "APL CIENTIFICA LTDA",
       "orgaoSubRogado": null,
-      "unidadeOrgaoParteEnvolvida": {
-        "codigoUnidade": "158125",
-        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
-        "municipioNome": "Blumenau",
-        "codigoIbge": "4202404",
-        "ufSigla": "SC",
-        "ufNome": "Santa Catarina"
-      },
-      "dataPublicacaoPncp": "2026-11-13T21:12:11",
       "unidadeOrgao": {
         "codigoUnidade": "158379",
         "nomeUnidade": "INST.FED.CATARINENSE/CAMPUS VIDEIRA",
@@ -4467,28 +4427,68 @@
         "ufNome": "Santa Catarina"
       },
       "unidadeSubRogada": null,
-      "informacaoComplementar": null,
+      "niFornecedor": "46676590000259",
+      "tipoPessoa": "PJ",
+      "categoriaProcesso": {
+        "id": 2,
+        "nome": "Compras"
+      },
+      "anoContrato": 2026,
       "sequencialContrato": 1694,
-      "processo": "23352.001311/2026-49",
-      "tipoPessoaSubContratada": null,
       "numeroRetificacao": 0,
+      "dataPublicacaoPncp": "2026-11-13T21:12:11",
+      "orgaoParteEnvolvida": {
+        "cnpj": "10635424000186",
+        "nome": "INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE"
+      },
+      "unidadeOrgaoParteEnvolvida": {
+        "codigoUnidade": "158125",
+        "nomeUnidade": "INST.FED.DE EDUC., CIENC. E TEC. CATARINENSE",
+        "municipioNome": "Blumenau",
+        "codigoIbge": "4202404",
+        "ufSigla": "SC",
+        "ufNome": "Santa Catarina"
+      },
+      "dataAtualizacao": "2026-11-13T21:16:57",
+      "tipoPessoaSubContratada": null,
+      "dataAssinatura": "2026-11-05",
+      "dataVigenciaInicio": "2026-11-05",
+      "dataVigenciaFim": "2026-12-31",
+      "processo": "23352.001311/2026-49",
+      "nomeRazaoSocialFornecedor": "APL CIENTIFICA LTDA",
+      "informacaoComplementar": null,
+      "tipoParteEnvolvida": {
+        "id": 1,
+        "nome": "Gerenciadora",
+        "descricao": null
+      },
+      "frutoAdesao": false,
+      "tipoContrato": {
+        "id": 7,
+        "nome": "Empenho",
+        "descricao": "Ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de condição futura, podendo substituir o termo de contrato em hipóteses específicas previstos em lei.",
+        "statusAtivo": true
+      },
+      "numeroContratoEmpenho": "2026NE000236",
+      "niFornecedorSubContratado": null,
+      "numeroControlePNCP": "10635424000186-2-001694/2026",
+      "dataAtualizacaoGlobal": "2026-11-13T21:16:57",
+      "emendaParlamentar": false,
       "receita": false,
       "numeroParcelas": 1,
+      "temRemanejamento": false,
       "nomeFornecedorSubContratado": null,
       "objetoContrato": "AQUISIÇÃO DE  DE EQUIPAMENTOS GERAIS E MATERIAIS PARA O IFC CAMPUS VIDEIRA (MANEQUIM SIMULADOR BEBÊ PARA TREINO DE RCP ELETRÔNICO), CONFORME DESPACHO Nº 368/2026 - DAP/VID.",
-      "temRemanejamento": false,
-      "emendaParlamentar": false,
       "valorInicial": 10161.88,
       "valorParcela": 10161.88,
       "valorGlobal": 10161.88,
       "valorAcumulado": null,
-      "dataAtualizacaoGlobal": "2026-11-13T21:16:57",
-      "urlCipi": null,
       "identificadorCipi": null,
-      "numeroControlePNCP": "10635424000186-2-001694/2026",
+      "urlCipi": null,
+      "usuarioNome": "Contratos.gov.br",
+      "numeroControlePncpCompra": "10635424000186-1-000187/2026",
       "codigoPaisFornecedor": null,
       "numeroControlePncpAta": "10635424000186-1-000187/2026-000016",
-      "numeroControlePncpCompra": "10635424000186-1-000187/2026",
       "origem": "pncp",
       "vinculo": "pncp",
       "confianca": "alta",

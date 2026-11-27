@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "url_pncp": "https://pncp.gov.br/app/editais/15180714000104/2025/000353",
+  "criado_em": "2026-11-27T09:13:47-03:00",
+  "atualizado_em": "2026-11-27T09:26:04-03:00",
+  "chaves_integracao": {
+    "cnpj_orgao": "15180714000104",
+    "uasg_codigo": "153038",
+    "uasg_nome": "UNIVERSIDADE FEDERAL DA BAHIA-UF/BA",
+    "numero_compra": "90042",
+    "ano_compra": 2025,
+    "numero_controle_pncp": "15180714000104-1-000353/2025"
+  },
+  "arquivo_html": "relatorio_compra_90042_2025.html",
+  "ultima_duracao_segundos": 19.2,
+  "buscar_empenhos_portal": false,
+  "resumo_cards": [
+    {
+      "chave": "itens",
+      "rotulo": "Itens",
+      "valor": 18,
+      "exibicao": "18",
+      "descricao": "Itens publicados no edital"
+    },
+    {
+      "chave": "itens_homologados",
+      "rotulo": "Itens homologados",
+      "valor": 18,
+      "exibicao": "18",
+      "descricao": "Itens empenhados + não empenhados"
+    },
+    {
+      "chave": "itens_empenhados",
+      "rotulo": "Itens empenhados",
+      "valor": 1,
+      "exibicao": "1",
+      "descricao": "Execução acima de 0%"
+    },
+    {
+      "chave": "itens_nao_empenhados",
+      "rotulo": "Itens não empenhados",
+      "valor": 17,
+      "exibicao": "17",
+      "descricao": "Execução igual a 0%, excluídos desertos"
+    },
+    {
+      "chave": "itens_desertos",
+      "rotulo": "Itens desertos",
+      "valor": 0,
+      "exibicao": "0",
+      "descricao": "Valor homologado igual a R$ 0,00"
+    },
+    {
+      "chave": "itens_resultados_pendentes",
+      "rotulo": "Resultados pendentes",
+      "valor": 0,
+      "exibicao": "0",
+      "descricao": "Falha ao consultar resultados no PNCP"
+    },
+    {
+      "chave": "valor_estimado",
+      "rotulo": "Valor estimado",
+      "valor": 594422.1,
+      "exibicao": "R$ 594.422,10",
+      "descricao": "Soma dos valores estimados por item"
+    },
+    {
+      "chave": "valor_homologado",
+      "rotulo": "Valor homologado",
+      "valor": 925847.4,
+      "exibicao": "R$ 925.847,40",
+      "descricao": "Soma dos resultados homologados"
+    },
+    {
+      "chave": "empenhado_mapeado",
+      "rotulo": "Empenhado mapeado",
+      "valor": 19200.0,
+      "exibicao": "R$ 19.200,00",
+      "descricao": "1 de 1 registros com detalhamento"
+    }
+  ]
+}
